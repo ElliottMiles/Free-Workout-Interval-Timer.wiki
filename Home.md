@@ -15,12 +15,7 @@ no account, no internet connection, and no ads, ever.
 - Save, duplicate, reorder, and edit as many workouts as you like
 - Works completely offline — nothing ever leaves your device
 
-## Get the app
-
-<!-- Replace this with your real App Store link once the app is live -->
-[Download on the App Store](#)
-
 ## More
 
-- [Support](support.md)
-- [Privacy Policy](privacy.md)
+- [Support](https://github.com/ElliottMiles/Free-Workout-Interval-Timer/wiki/Support)
+- [Privacy Policy](https://github.com/ElliottMiles/Free-Workout-Interval-Timer/wiki/Privacy-Policy)

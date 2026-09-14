@@ -37,5 +37,5 @@ device.
 
 ## More
 
-- [Home](index.md)
-- [Privacy Policy](privacy.md)
+- [Home](https://github.com/ElliottMiles/Free-Workout-Interval-Timer/wiki)
+- [Privacy Policy](https://github.com/ElliottMiles/Free-Workout-Interval-Timer/wiki/Privacy-Policy)

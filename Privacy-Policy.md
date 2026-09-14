@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** _fill in when you publish this_
+**Effective date:** 9/14/2026
 
 Free Workout Interval Timer does not collect, store, or share any personal data.
 That's not a policy choice we're promising to keep — the app has no way to do it,
